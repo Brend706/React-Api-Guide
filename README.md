@@ -1,3 +1,21 @@
+# React Guide using Dog API and Pokémon API
+
+This project is a React practice guide that consumes the Dog API and the Pokémon API.
+
+It is built using reusable components, React Hooks such as `useState` and `useEffect`, and a main layout with a simple lateral navigation menu to access each route.
+
+The purpose of this project is to practice React fundamentals, API consumption, state management, effects, and component organization.
+
+## Features
+- API consumption (Dog API & Pokémon API)
+- React Hooks (useState, useEffect)
+- Pagination
+- LocalStorage persistence
+- Custom Hooks
+- Responsive UI with Tailwind CSS
+
+---
+
 # Welcome to React Router!
 
 A modern, production-ready template for building full-stack React applications using React Router.

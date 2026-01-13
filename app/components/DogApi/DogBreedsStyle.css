@@ -1,0 +1,38 @@
+/* Estilos simples para la lista en columnas */
+
+.breeds-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 1200px;
+  
+  /* Configuración de columnas */
+  column-count: 4; /* Número de columnas */
+  column-gap: 20px; /* Espacio entre columnas */
+}
+
+.breeds-list li {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  text-transform: capitalize; /* Coloca en mayuscula la primera letra de cada palabra*/
+  
+  /* Evita que los elementos se corten entre columnas */
+  break-inside: avoid;
+
+  background-color: #f0f4f8;
+  border-radius: 6px;
+}
+
+/* Efecto hover simple */
+.breeds-list li:hover {
+  background-color: #d1e0f0;
+}
+
+/* Estilo para el mensaje de carga */
+.message-loading {
+  text-align: center;
+  font-size: 1.2em;
+  color: #555;
+  margin-top: 20px;
+}
+
